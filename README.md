@@ -1,8 +1,8 @@
-# 🦾 JointSense — Embedded Movement Monitoring System
+# 🦾 JointSense — Embedded Movement Monitoring System 🛸
 
-![Embedded](https://img.shields.io/badge/Embedded-Systems-0F766E?style=flat-square)
-![Signal Processing](https://img.shields.io/badge/Signal-Processing-0369A1?style=flat-square)
-![VLSI](https://img.shields.io/badge/VLSI-Exploration-1E293B?style=flat-square)
+![Embedded](https://img.shields.io/badge/Embedded-Systems-0F766E?style=for-the-badge)
+![Signal Processing](https://img.shields.io/badge/Signal-Processing-0369A1?style=for-the-badge)
+![VLSI](https://img.shields.io/badge/VLSI-Exploration-1E293B?style=for-the-badge)
 
 ECE • Embedded Systems • Digital Design • Signal Processing • VLSI Exploration
 
@@ -178,6 +178,8 @@ Embedded Systems | RTL Design | Digital Electronics | VLSI
 
 JointSense is an educational engineering prototype and is not a medical diagnostic device.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/TFPdmm3rdzeZ0kP3zG/giphy.gif" width="220" alt="JointSense-Embedded-Movement-Monitor preview" />
+  <img src="https://media.giphy.com/media/TFPdmm3rdzeZ0kP3zG/giphy.gif" width="240" alt="JointSense-Embedded-Movement-Monitor preview" />
 </p>
