@@ -176,10 +176,10 @@ JointSense is an educational engineering prototype and is not a medical diagnost
 
 ---
 
-### 😄 Project Vibe
+### 🌸 Project Vibe ✨
 
-> 🦾 *Turning physical movement into digital signals & intelligent insights!* ⚡
+> 🦋 *Turning physical movement into clean digital signals & smart insights!* 💖⚡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/pigeon/Raw_sensor_voltages/Is_this_human_motion.png" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/pigeon/Tiny_sensor_voltages/Is_this_smart_movement_tracking.png" width="380" alt="JointSense-Embedded-Movement-Monitor cute meme" />
 </p>
