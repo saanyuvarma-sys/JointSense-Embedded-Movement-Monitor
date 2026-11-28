@@ -176,7 +176,7 @@ JointSense is an educational engineering prototype and is not a medical diagnost
 
 ---
 
-### 🌿 Project Vibe ✨
+### 🌸 Project Vibe ✨
 
 > 🦋 *Turning physical movement into clean digital signals & smart insights!* ✨⚡
 
