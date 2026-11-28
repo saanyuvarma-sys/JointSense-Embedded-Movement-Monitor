@@ -173,3 +173,7 @@ Embedded Systems | RTL Design | Digital Electronics | VLSI
 ⚠️ Disclaimer
 
 JointSense is an educational engineering prototype and is not a medical diagnostic device.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/TFPdmm3rdzeZ0kP3zG/giphy.gif" width="260" alt="JointSense-Embedded-Movement-Monitor preview" />
+</p>
