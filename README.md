@@ -181,5 +181,5 @@ JointSense is an educational engineering prototype and is not a medical diagnost
 > 🦋 *Turning physical movement into clean digital signals & smart insights!* 💖⚡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/pigeon/Tiny_sensor_voltages/Is_this_smart_movement_tracking.png" width="380" alt="JointSense-Embedded-Movement-Monitor cute meme" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="JointSense-Embedded-Movement-Monitor cute meme" />
 </p>
