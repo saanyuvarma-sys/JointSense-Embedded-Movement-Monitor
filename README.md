@@ -1,15 +1,19 @@
-🦿 JointSense — Embedded Movement Monitoring System
+# 🦾 JointSense — Embedded Movement Monitoring System
+
+![Embedded](https://img.shields.io/badge/Embedded-Systems-0F766E?style=flat-square)
+![Signal Processing](https://img.shields.io/badge/Signal-Processing-0369A1?style=flat-square)
+![VLSI](https://img.shields.io/badge/VLSI-Exploration-1E293B?style=flat-square)
 
 ECE • Embedded Systems • Digital Design • Signal Processing • VLSI Exploration
 
 JointSense is a movement-monitoring prototype exploring how physical movement can be converted into digital information using sensors, embedded systems, signal processing and intelligent analysis.
 
-🔗 Live Prototype:
+## 🔗 Live Prototype
 https://joint-sense-ai-movement-prototype--25321a0474saany.replit.app
 
 ---
 
-🔍 Project Idea
+## 🔍 Project Idea
 
 The basic idea is:
 
@@ -21,7 +25,7 @@ The next stage is to connect the concept with real embedded hardware.
 
 ---
 
-⚙️ Proposed ECE Architecture
+## ⚙️ Proposed ECE Architecture
 
         HUMAN MOVEMENT
               ↓
