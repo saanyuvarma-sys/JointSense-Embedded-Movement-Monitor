@@ -173,3 +173,13 @@ Embedded Systems | RTL Design | Digital Electronics | VLSI
 ⚠️ Disclaimer
 
 JointSense is an educational engineering prototype and is not a medical diagnostic device.
+
+---
+
+### 😄 Project Vibe
+
+> 🦾 *Turning physical movement into digital signals & intelligent insights!* ⚡
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="320" alt="Project meme" />
+</p>
